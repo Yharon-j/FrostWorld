@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#29251d">
+  <meta name="description" content="FrostWorld — модифицированный Minecraft-сервер. Сборка, подключение и руководства для игроков.">
+  <title>FrostWorld — уютный уголок в большом мире</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="paper-noise" aria-hidden="true"></div>
+  <header class="site-header wrap">
+    <a class="brand" href="index.html" aria-label="FrostWorld — главная">
+      <img src="images/logo.png" alt="логотип сервера">
+      <span><b>FrostWorld</b><small>мир, в который хочется вернуться</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Основная навигация">
+      <a class="active" href="index.html">Главная</a>
+      <a href="#guides">Гайды</a>
+      <a href="#connect">Подключение</a>
+      <a href="#about">О сервере</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="welcome">
+      <div class="welcome-copy">
+        <p class="kicker"><span class="kicker-dot"></span> Добро пожаловать, странник</p>
+        <h1>Твой следующий<br><em>дом в Minecraft.</em></h1>
+        <p class="welcome-text">FrostWorld — мир магии, технологий и приключений. Здесь можно строить, исследовать, создавать сложные механизмы и находить собственный путь.</p>
+        <div class="welcome-actions">
+          <a class="button button-warm" href="#connect">Как начать играть <span>→</span></a>
+          <a class="text-link" href="#guides">Заглянуть в библиотеку</a>
+        </div>
+      </div>
+      <div class="welcome-note">
+        <span class="note-pin">✦</span>
+        <span class="note-label">Заметка на полях</span>
+        <p>Не знаешь, с чего начать? Загляни в руководство новичка. Мы собрали там самое важное.</p>
+        <a href="guides/start.html">Открыть первую страницу ↗</a>
+      </div>
+      <div class="snowflake snowflake-one">✧</div>
+      <div class="snowflake snowflake-two">❄</div>
+    </section>
+
+    <section class="quick-strip" id="connect" aria-label="Информация для подключения">
+      <div class="quick-item">
+        <span class="quick-icon">⌂</span>
+        <div><small>Адрес сервера</small><strong id="server-ip">frostworld.gomc.me</strong></div>
+        <button class="copy-button" data-copy="frostworld.gomc.me" aria-label="Скопировать IP">Копировать</button>
+      </div>
+      <div class="quick-item">
+        <span class="quick-icon">⚒</span>
+        <div><small>Версия игры</small><strong>Minecraft 1.21.1 · NeoForge</strong></div>
+      </div>
+      <a class="quick-item quick-download" href="https://drive.google.com/file/d/1iNWF8oSAQO76k-6l1mDrCP99sXQ4VoTl/view?usp=sharing" target="_blank" rel="noopener">
+        <span class="quick-icon">↓</span>
+        <div><small>Файлы для игры</small><strong>Скачать сборку <span>↗</span></strong></div>
+      </a>
+    </section>
+
+    <section class="section-block" id="guides">
+      <div class="section-heading">
+        <div><p class="kicker">Путеводитель</p><h2>С чего начнём?</h2></div>
+        <p>Небольшая библиотека знаний, которая поможет освоиться в FrostWorld.</p>
+      </div>
+      <div class="guide-grid">
+        <a class="guide-card guide-featured" href="guides/start.html">
+          <div class="card-top"><span class="card-symbol">✦</span><span class="card-category">Для новичков</span></div>
+          <div><h3>Первые шаги</h3><p>Установка сборки, подключение и первые минуты на сервере.</p></div>
+          <span class="card-arrow">Открыть руководство →</span>
+        </a>
+        <a class="guide-card" href="guides/thaumaturge.html">
+          <div class="card-top"><span class="card-symbol">☽</span><span class="card-category">Магия</span></div>
+          <div><h3>Thaumaturge</h3><p>Исследования, аспекты, узлы ауры и инфузии.</p></div>
+          <span class="card-arrow">Читать гайд →</span>
+        </a>
+        <a class="guide-card" href="guides/iu.html">
+          <div class="card-top"><span class="card-symbol">⚙</span><span class="card-category">Технологии</span></div>
+          <div><h3>Industrial Upgrade</h3><p>Производственные цепочки и полезные советы.</p></div>
+          <span class="card-arrow">Читать гайд →</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="lower-grid" id="about">
+      <article class="welcome-panel">
+        <p class="kicker">О FrostWorld</p>
+        <h2>Не просто сборка модов.</h2>
+        <p>FrostWorld объединяет магию, индустрию, исследование измерений и собственную систему прогрессии. Здесь есть место и большим автоматизированным фабрикам, и древним тайнам, которые ещё предстоит раскрыть.</p>
+        <p class="signature">Устраивайся поудобнее. Впереди много интересного.</p>
+      </article>
+      <aside class="community-panel">
+        <div class="lantern">♨</div>
+        <p class="kicker">Есть вопросы?</p>
+        <h2>Загляни в Discord</h2>
+        <p>Общение, новости сервера, помощь и разговоры у виртуального костра.</p>
+        <a class="button button-outline" href="https://discord.gg/uJrtS4T346" target="_blank" rel="noopener">Перейти в Discord ↗</a>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>❄ FrostWorld</span>
+    <span>Сделано с теплом и парой redstone-механизмов.</span>
+    <a href="#">Наверх ↑</a>
+  </footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
